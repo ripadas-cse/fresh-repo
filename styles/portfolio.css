@@ -1,0 +1,242 @@
+main{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.text-color{
+    color: #ff0000;
+}
+.font{
+    font-size: 50px;
+    font-style:unset;
+    font-weight: 800;
+}
+
+.header{
+   background-image: url("../images/developer.png"), url("../images/header_bg.png");
+   background-repeat: no-repeat;
+   background-position: top left, bottom right;
+    /* 2. Image-er original lamba size dhore rakhbe jate kete na jay */
+    background-size: contain; 
+     /* 3. Header-er bhetor thikoto height ebong faka jaega dorkar jate text-ti dhorte pare */
+    min-height: 100vh;
+    position: relative;
+    
+}
+nav{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 50px 0 150px;
+    
+    
+}
+ nav ul {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-style:none;
+    list-style:none;
+    justify-content: center;
+    align-items: center;
+    margin:  50px 0 50px 150px;
+    
+   }
+nav ul  a{
+    text-decoration:none;
+    color: black;
+    font-size: 20px;
+}
+.btn{
+    background-color: #ff0000;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.banner{
+    display:flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin: 0px 20px 0 150px;
+   
+}
+.banner-content{
+    flex: 1;
+    min-width: 300px;
+    text-align: justify;
+}
+.profile-pic {
+    max-width: 100%;
+    max-width: 100%; 
+    height: 600px;
+    width: 500px;
+}
+.about-title{
+    font-size: 35px;
+    font-weight: 800;
+    color: rgba(0, 0, 0, 0.732);
+    text-align: center;
+    border-radius: 10px;
+    
+}
+.secendary-bg{
+    background-color:antiquewhite;
+    border-radius: 10px;
+}
+
+.about{
+    color: rgba(0, 0, 0, 0.827);
+    text-align: justify;
+    margin: 80px;
+    border-radius: 50px;
+    padding: 100px 130px 100px 130px;
+    
+}
+
+.about-items{
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.item-title{
+    font-weight: 550;
+    font-size: 15px;
+    color: black;
+}
+.item-description{
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.649);
+}
+.skill-description{
+    font-weight: 400;
+    text-align: justify;
+    padding: 0px 0 50px 0;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.skill{
+    border-radius:50px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 0px; 
+    
+}
+.skill2-container{
+    display: flex;
+    gap: 20px;
+}
+.skill2{
+    padding: 20px;
+    text-align:justify;
+    box-shadow: 0 6px 50px 0 rgba(0, 0, 0, 0.404);
+}
+main section{
+    margin-bottom: 80px;
+    margin-top: 100px ;
+}
+.resume-title{
+    font-size: 30px;
+    text-align: center;
+}
+.resume-column-title{
+    font-size: 25px;
+    
+}
+.experience{
+    color: rgba(0, 0, 0, 0.56);
+    text-align: justify;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+.resume-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    text-align: justify;
+    box-shadow: 0 6px 50px 0 rgba(0, 0, 0, 0.404);
+}
+.resume hr{
+     margin: 0px;
+     
+}
+.download-cv{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 0;
+  
+}
+
+
+
+/* মোবাইল ও ট্যাবলেটের জন্য রেসপন্সিভ কোড */
+@media (max-width: 768px) {
+    nav {
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    nav ul {
+        margin: 20px 0;
+    }
+
+    .banner {
+        flex-direction: column-reverse; /* মোবাইলে ছবি আগে অথবা পরে নেওয়ার জন্য (উল্টে যাবে) */
+        text-align: center;
+    }
+
+    .banner-content {
+        text-align: center;
+    }
+
+    /* HTML এর ফিক্সড হাইট-উইডথ ওভাররাইড করার জন্য */
+    .profile-pic {
+        width: 100% !important;
+        max-width: 350px; /* মোবাইলে ছবি যেন অতিরিক্ত বড় না হয় */
+        height: auto !important;
+    }
+
+    .about {
+        padding: 40px 20px; /* মোবাইলে ভেতরের অতিরিক্ত প্যাডিং কমানো হলো */
+        margin-top: 50px;
+    }
+
+    .about-items {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+.footer-column{
+    width:50%;
+    padding: 20px;
+    text-align: center;
+}
+.foot{
+    display: flex;
+    gap: 100px;
+}
+footer input[type="text"], input[type="Email"], input[type="textarea"],input[type="submit"]{
+    display: block;
+    background-color: aliceblue;
+    height: 30px;
+    border-radius: 5px;
+    width: 60%;
+    text-align: center;
+    padding: 10px;
+    margin: 30px auto;
+    border: none;
+}
+footer textarea {
+    height: 100px; /* textarea-র জন্য আলাদা height */
+    resize: vertical;
+}
